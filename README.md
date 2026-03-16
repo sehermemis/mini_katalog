@@ -1,17 +1,33 @@
-# mini_katalog
+Proje Adı
+Mini Katalog
 
-A new Flutter project.
+Kısa Açıklama
+Mini Katalog, Flutter kullanılarak geliştirilmiş basit bir ürün listeleme uygulamasıdır. Uygulama, bir API üzerinden ürün verilerini çekerek kullanıcıya grid görünümünde sunar. Kullanıcılar ürünleri inceleyebilir, detay sayfasına gidebilir ve ürünleri sepete ekleyebilir.
 
-## Getting Started
+Özellikler
+API üzerinden ürün verisi çekme
+Ürünleri grid yapısında listeleme
+Ürün detay sayfası
+Sepete ürün ekleme ve çıkarma
+Ürün arama özelliği
+Kullanılan Teknolojiler
+Flutter
+Dart
+HTTP package
+FakeStore API
+Flutter Sürümü
+Flutter 3.41.4
 
-This project is a starting point for a Flutter application.
+Kullanılan API
+https://dummyjson.com/products
 
-A few resources to get you started if this is your first Flutter project:
+Çalıştırma Adımları
+Projeyi bilgisayarınıza klonlayın veya indirin.
+Proje klasörüne gidin.
+Terminalde aşağıdaki komutu çalıştırarak gerekli paketleri yükleyin:
+flutter pub get
+Uygulamayı çalıştırmak için:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+flutter run
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Android Emulator veya fiziksel cihaz ile uygulamayı test edebilirsiniz.
